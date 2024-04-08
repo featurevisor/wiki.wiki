@@ -8,7 +8,7 @@ Most recent PRs are listed on top:
 | ------------------------------------------------------- | ---------- | -------------------------------------------------------------------- | ------ | ------------------------------------------------------------- |
 | https://github.com/featurevisor/featurevisor/pull/295   | ✅          | ❌                                                                    | ❌      | ❌ |
 | https://github.com/featurevisor/featurevisor/pull/279   | ✅          | ❌                                                                    | ❌      | [✅](https://github.com/featurevisor/featurevisor-roku/pull/2) |
-| https://github.com/featurevisor/featurevisor/issues/248 | ✅          | ❌ ([PR](https://github.com/featurevisor/featurevisor-swift/pull/63)) | ❌      | ✅                                                             |
+| https://github.com/featurevisor/featurevisor/issues/248 | ✅          | ❌ ([PR](https://github.com/featurevisor/featurevisor-swift/pull/63)) | ✅       | ✅                                                             |
 | https://github.com/featurevisor/featurevisor/issues/236 | ✅          | ✅                                                                    | ❌      | ✅                                                             |
 | https://github.com/featurevisor/featurevisor/issues/212 | ✅          | ❌                                                                    | ❌      | ❌                                                             |
 | https://github.com/featurevisor/featurevisor/issues/211 | ✅          | ❌                                                                    | ✅      | ✅                                                             |
