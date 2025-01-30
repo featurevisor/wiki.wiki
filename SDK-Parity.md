@@ -6,6 +6,7 @@ Most recent PRs are listed on top:
 
 | PR                                                      | JavaScript | Swift                                                                | Kotlin | Roku                                                          |
 | ------------------------------------------------------- | ---------- | -------------------------------------------------------------------- | ------ | ------------------------------------------------------------- |
+| https://github.com/featurevisor/featurevisor/pull/340   | ✅          | ❌                                                                    | ❌      | ❌ |
 | https://github.com/featurevisor/featurevisor/pull/337   | ✅          | ❌                                                                    | ❌      | ❌ |
 | https://github.com/featurevisor/featurevisor/pull/334   | ✅          | ❌                                                                    | ❌      | ❌ |
 | https://github.com/featurevisor/featurevisor/pull/335   | ✅          | ❌                                                                    | ❌      | ✅ |
