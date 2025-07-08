@@ -4,6 +4,12 @@ It helps get a quick glance if all SDKs are aligned or not.
 
 Most recent PRs are listed on top:
 
+## v2.x
+
+TODO
+
+## v1.x
+
 | PR                                                      | JavaScript | Swift                                                                | Kotlin | Roku                                                          |
 | ------------------------------------------------------- | ---------- | -------------------------------------------------------------------- | ------ | ------------------------------------------------------------- |
 | https://github.com/featurevisor/featurevisor/pull/354   | ✅          | ❌                                                                    | ❌      | ❌ |
