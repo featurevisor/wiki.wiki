@@ -2,6 +2,8 @@ This page lists number of fixes or new features introduced to the JavaScript SDK
 
 It helps get a quick glance if all SDKs are aligned or not.
 
+The version headings are based on JavaScript SDK, which other SDKs are expected to follow.
+
 Most recent PRs are listed on top:
 
 ## v2.x
